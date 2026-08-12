@@ -1,0 +1,14 @@
+{
+  "name": "livestream-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:media": "node index.js",
+    "start:api": "node api-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-media-server": "^2.6.2"
+  }
+}
